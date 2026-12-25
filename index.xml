@@ -11,8 +11,63 @@
     </image>
     <generator>Hugo -- 0.165.0</generator>
     <language>zh</language>
-    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://hugo.123450908.xyz/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bybit充值流程</title>
+      <link>https://hugo.123450908.xyz/posts/2026-12-25/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://hugo.123450908.xyz/posts/2026-12-25/</guid>
+      <description>&lt;hr&gt;
+&lt;h1 id=&#34;欧易-okx--bybit--美区-apple-礼品卡-完整复用流程&#34;&gt;欧易 (OKX) → Bybit → 美区 Apple 礼品卡 完整复用流程&lt;/h1&gt;
+&lt;h2 id=&#34;阶段一准备工作首次操作必看&#34;&gt;阶段一：准备工作（首次操作必看）&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;先开卡再充值&lt;/strong&gt;：在 Bybit 账户余额为零时先完成 Bybit 虚拟卡申请，可解锁新用户福利（如首月消费返现及“充值满 100 USDT 送 10 USDT 空投”）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;确认代理节点&lt;/strong&gt;：&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;平时操作 Bybit 和礼品卡平台用新加坡、韩国等常用节点即可（若 Bybit 提示网络不可用，切换韩国节点）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;最后一步&lt;/strong&gt;在 iPhone App Store 里“兑换礼品卡、首次下单”时，建议切到&lt;strong&gt;美国节点&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;&lt;strong&gt;准备接收邮箱&lt;/strong&gt;：准备一个常用且能正常收信的邮箱（如 Gmail、QQ 邮箱、163 邮箱）用于接收卡密双保险。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;阶段二欧易-okx-提币充值到-bybit&#34;&gt;阶段二：欧易 (OKX) 提币充值到 Bybit&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;核心铁律&lt;/strong&gt;：转出方（欧易）与接收方（Bybit）选择的&lt;strong&gt;转账网络（链）必须完全一致&lt;/strong&gt;，否则资产可能丢失。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;在 Bybit 获取收款地址&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;打开 Bybit 卡页面 → 点击 &lt;strong&gt;「充值」&lt;/strong&gt; → 选择 &lt;strong&gt;「存入加密货币」&lt;/strong&gt; → 选择 &lt;strong&gt;&lt;code&gt;USDT&lt;/code&gt;&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;选择低手续费网络：推荐 &lt;strong&gt;&lt;code&gt;APT&lt;/code&gt; (Aptos)&lt;/strong&gt;（或两平台都支持的 &lt;code&gt;Polygon&lt;/code&gt; / &lt;code&gt;Arbitrum&lt;/code&gt; / &lt;code&gt;TRC20&lt;/code&gt;）。&lt;/li&gt;
+&lt;li&gt;点击&lt;strong&gt;复制钱包地址&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;&lt;strong&gt;在欧易 (OKX) 发起提币&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;（若余额不足，先在资产页通过 C2C 用人民币买好 USDT）。&lt;/li&gt;
+&lt;li&gt;进入 &lt;strong&gt;「资产」&lt;/strong&gt; → &lt;strong&gt;「提币」&lt;/strong&gt; → &lt;strong&gt;「提取数字货币」&lt;/strong&gt; → 选择 &lt;strong&gt;&lt;code&gt;USDT&lt;/code&gt;&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;提币目标选 &lt;strong&gt;「交易所」&lt;/strong&gt; → 网络选择与 Bybit &lt;strong&gt;完全相同&lt;/strong&gt;的链（如 &lt;strong&gt;&lt;code&gt;APT&lt;/code&gt;&lt;/strong&gt;）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;粘贴&lt;/strong&gt;刚才复制的 Bybit 地址。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;输入金额&lt;/strong&gt;：注意扣除链上转账费后的&lt;strong&gt;实际到账金额&lt;/strong&gt;（若想拿新户空投奖励，建议转 &lt;strong&gt;110 USDT&lt;/strong&gt; 以上）。&lt;/li&gt;
+&lt;li&gt;核对地址与网络无误后，完成人脸识别发出转账。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;&lt;strong&gt;确认到账&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;等待 1~3 分钟刷新 Bybit 首页即可看到 USDT 到账。&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;费用说明&lt;/em&gt;：Bybit 卡是美元卡，卡面会折算显示为美元余额；直接刷卡消费时系统会自动将 USDT 兑换为美元并收取约 &lt;strong&gt;0.9%&lt;/strong&gt; 的加密货币兑换费。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;阶段三购买美区-apple-礼品卡按需求二选一&#34;&gt;阶段三：购买美区 Apple 礼品卡（按需求二选一）&lt;/h2&gt;
+&lt;h3 id=&#34;路线-a直接用-bybit-里的-usdt-买推荐省去换汇&#34;&gt;路线 A：直接用 Bybit 里的 USDT 买（推荐，省去换汇）&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;适用平台&lt;/em&gt;：&lt;strong&gt;Bitrefill&lt;/strong&gt; (&lt;code&gt;bitrefill.com&lt;/code&gt;) 或 &lt;strong&gt;CoinsBee&lt;/strong&gt; (&lt;code&gt;coinsbee.com&lt;/code&gt;)，通常无需注册 KYC。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>腾讯发布 CodeBuddy Code CLI 平替 Cla</title>
       <link>https://hugo.123450908.xyz/posts/2026-11-05/</link>
